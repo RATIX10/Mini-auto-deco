@@ -1,3 +1,3 @@
-# Template Mod
+# Mini-auto-deco
 
-Edit about.md to change this
+This si a demo of a mini autodeco mod.
