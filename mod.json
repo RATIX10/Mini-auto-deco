@@ -1,17 +1,73 @@
 {
-	"geode": "$GEODE_VERSION",
+	"geode": "6.0.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
-	"id": "$MOD_ID",
-	"name": "$MOD_NAME",
-	"version": "$MOD_VERSION",
-	"developer": "$MOD_DEVELOPER",
-	"description": "$MOD_DESCRIPTION",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
+	"id": "custom.mini_auto_deco",
+	"name": "Mini Auto-Deco",
+	"version": "v1.5.0",
+	"developer": "CustomCreator",
+	"description": "Create samples, use built-in Modern and Blood base styles, save/share style JSON files, and apply decorations.",
+	"settings": {
+		"language": {
+			"type": "string",
+			"name": "Language / Jazyk",
+			"description": "Select the mod interface language (Default: English).",
+			"default": "English",
+			"one-of": [
+				"English",
+				"Slovenčina"
+			]
+		},
+		"active-style": {
+			"type": "string",
+			"name": "Active Style / Aktívny štýl",
+			"description": "Choose style preset or custom saved style (default, modern, blood).",
+			"default": "default",
+			"one-of": [
+				"default",
+				"modern",
+				"blood"
+			]
+		},
+		"hide-sample-base": {
+			"type": "bool",
+			"name": "Hide Sample Base / Skryť základ vzoru",
+			"description": "Hide base sample objects after saving the sample.",
+			"default": true
+		},
+		"apply-to-blocks": {
+			"type": "bool",
+			"name": "Decorate Blocks / Dekorovať bloky",
+			"description": "Apply saved or preset block style to selected blocks.",
+			"default": true
+		},
+		"apply-to-spikes": {
+			"type": "bool",
+			"name": "Decorate Spikes / Dekorovať spiky",
+			"description": "Apply saved or preset spike style to selected spikes.",
+			"default": true
+		},
+		"apply-to-slopes": {
+			"type": "bool",
+			"name": "Decorate Slopes / Dekorovať slopy",
+			"description": "Apply saved or preset slope style to selected slopes.",
+			"default": true
+		},
+		"apply-to-orbs": {
+			"type": "bool",
+			"name": "Decorate Orbs & Pads / Dekorovať orby a pady",
+			"description": "Apply saved or preset orb/pad style to selected orbs and pads.",
+			"default": true
+		},
+		"random-rotation": {
+			"type": "bool",
+			"name": "Randomize Rotation / Náhodná rotácia",
+			"description": "Slightly vary rotation of placed decoration objects.",
+			"default": false
+		}
 	}
 }
